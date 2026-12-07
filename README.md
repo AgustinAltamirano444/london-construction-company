@@ -26,6 +26,8 @@ npm run preview
 
 `build` type-checks and writes a static site to `dist/` (preview on http://localhost:4183). Upload `dist/` to any static host.
 
+**Netlify:** import the GitHub repo; `netlify.toml` already sets the build command (`npm run build`), the publish folder (`dist`) and Node 22. For Netlify Drop, drag the `dist` folder, not the project folder.
+
 ## Structure
 
 | File | Purpose |
