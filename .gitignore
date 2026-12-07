@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+.env.local
+# Raw Instagram originals, contact sheets and scraped metadata stay local (38 MB); the site uses public/img.
+research/ig/

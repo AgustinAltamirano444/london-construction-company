@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <!-- Decorative placeholder shown until the visitor chooses to load the Google map. Not to scale. -->
+  <rect width="640" height="360" fill="#201e1c"/>
+  <g fill="none" stroke="#3a3632" stroke-width="10" stroke-linecap="round">
+    <path d="M-20 250 C120 230 220 210 330 190 S540 150 680 120"/>
+    <path d="M300 -20 C310 80 318 160 330 190 S350 300 360 400"/>
+  </g>
+  <g fill="none" stroke="#2e2b28" stroke-width="5" stroke-linecap="round">
+    <path d="M-20 110 L200 140 L420 70 L680 40"/>
+    <path d="M90 -20 L140 380"/>
+    <path d="M480 -20 L520 380"/>
+    <path d="M-20 320 L250 300 L680 330"/>
+    <path d="M200 140 L230 300"/>
+    <path d="M420 70 L440 170"/>
+  </g>
+  <path d="M540 220 C580 200 640 210 660 240 L660 380 L520 380 Z" fill="#26302a"/>
+  <circle cx="330" cy="190" r="34" fill="#c9a67a" fill-opacity=".12"/>
+  <path d="M330 196s-15-14-15-25a15 15 0 0 1 30 0c0 11-15 25-15 25Z" fill="#c9a67a"/>
+  <circle cx="330" cy="171" r="5" fill="#201e1c"/>
+</svg>

@@ -1,0 +1,6 @@
+# Design concept by DOBAA Studios: not for indexing yet. At launch replace with:
+# User-agent: *
+# Allow: /
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+User-agent: *
+Disallow: /

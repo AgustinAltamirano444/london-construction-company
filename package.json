@@ -1,0 +1,18 @@
+{
+  "name": "london-construction-company",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DOBAA Studios website concept for London Construction Company (Toms-Arbel Ltd), Hackney, London",
+  "scripts": {
+    "dev": "vite --port 5183 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4183 --strictPort",
+    "images": "python scripts/optimise_images.py"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
